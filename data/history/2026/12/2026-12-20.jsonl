@@ -1,0 +1,2 @@
+{"commit_id": 1196, "timestamp_utc": "2026-12-20T00:37:03.226843+00:00", "operation": "RATE_DELTA", "symbol": "SOL-PERP", "exchange": "Hyperliquid", "old_apr": 10.95, "new_apr": 10.36, "content_hash": "a2222f09387ac36b3beb620bdf183863a7c3a941570907718f7b264ca488d5a1"}
+{"commit_id": 1197, "timestamp_utc": "2026-12-20T00:37:03.226843+00:00", "operation": "RATE_DELTA", "symbol": "AVAX-PERP", "exchange": "Hyperliquid", "old_apr": 0.36, "new_apr": -2.69, "content_hash": "8e782d6c1a5e4d40b45abdfe4abb98b95bdd8e68d1a9b52935fa8ee589821201"}
